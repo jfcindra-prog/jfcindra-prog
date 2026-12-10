@@ -1,3 +1,5 @@
+![João Felipe Cindra — Information Systems, Artificial Intelligence, Python](banner-a-escuro.png)
+
 # João Felipe Cindra
 
 Information Systems student at UVA (2nd semester) in Rio de Janeiro, Brazil, focused on studying Artificial Intelligence.
